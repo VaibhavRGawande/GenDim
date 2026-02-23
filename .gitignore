@@ -1,0 +1,11 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE Directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
